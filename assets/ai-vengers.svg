@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112" role="img" aria-labelledby="title desc">
+  <title id="title">ai-vengers</title>
+  <desc id="desc">Workflow design for AI agents. See how the tools fit together</desc>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#16354a"/><stop offset="1" stop-color="#071729"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 5H395V96L384 107H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
+  <g transform="translate(32 29) scale(.32)">
+    <path d="M0-10V-26M-35 0V14M35 0V14M-24 20-16 29H16L24 20" fill="none" stroke="#d5ac68" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-28-5-20-13H20L28-5V13L19 22H-19L-28 13Z" stroke="#edc780" stroke-width="5" fill="#072137"/>
+    <path d="M0-33 7-26 0-19-7-26Z" fill="#9efaff" stroke="#e9c582" stroke-width="3"/>
+    <path d="M-13 1V9M13 1V9" stroke="#79f5ff" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold">
+    <text x="60" y="34" font-size="18" fill="#fff1d6">ai-vengers</text>
+    <text x="60" y="61" font-size="16" font-weight="normal" fill="#d5e3f0">Workflow design for AI agents.</text>
+    <text x="60" y="86" font-size="16" fill="#83e6e9">See how the tools fit together</text>
+  </g>
+  <path d="M364 33l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>

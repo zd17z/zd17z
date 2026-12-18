@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112" role="img" aria-labelledby="title desc">
+  <title id="title">CAF-ai</title>
+  <desc id="desc">Fixture-based LLM evaluation. 116 browser checks · 8 accessibility checks</desc>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#16354a"/><stop offset="1" stop-color="#071729"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 5H395V96L384 107H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
+  <g transform="translate(32 29) scale(.29)">
+    <path d="M-35-13 0-30 35-13 0 4Z" fill="#05314a" stroke="#edc780" stroke-width="5.3"/>
+    <path d="M-34 1 0 18 34 1M-34 14 0 31 34 14" stroke="#edc780" stroke-width="5.3" fill="none"/>
+    <path d="M0-23 21-13 0-3-21-13Z" fill="#58d9e8"/>
+    <path d="M0-23 21-13 0-13-21-13Z" fill="#adffff"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold">
+    <text x="60" y="34" font-size="18" fill="#fff1d6">CAF-ai</text>
+    <text x="60" y="61" font-size="16" font-weight="normal" fill="#d5e3f0">Fixture-based LLM evaluation.</text>
+    <text x="60" y="86" font-size="16" fill="#83e6e9" textLength="312" lengthAdjust="spacingAndGlyphs">116 browser checks · 8 accessibility checks</text>
+  </g>
+  <path d="M364 33l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>
