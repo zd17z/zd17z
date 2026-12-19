@@ -1,45 +1,37 @@
 <p align="center">
-  <a href="https://portfolio-zd17.vercel.app"><img src="./assets/portfolio.svg" width="100%" alt="zd17z — SDET · Test Automation &amp; QA — Play portfolio"></a><br>
-  <a href="#multi-model-architecture"><img
-    src="./assets/architecture.svg" width="25%" alt="Verification"></a><a href="#ai-agents"><img
-    src="./assets/agents.svg" width="25%" alt="AI agents"></a><a href="#full-stack"><img
-    src="./assets/full-stack.svg" width="25%" alt="LLM evaluations"></a><a href="#systems"><img
-    src="./assets/systems.svg" width="25%" alt="Test tools"></a>
+  <a href="https://portfolio-zd17.vercel.app"><img src="./assets/portfolio.svg" width="100%" alt="Play zd17z’s portfolio. SDET · Test automation &amp; QA"></a>
 </p>
 
-<p align="center">I design systems that test hardware, check software for regressions, and verify AI agents’ work.</p>
+<p align="center">I design test systems. I’ve validated 100+&nbsp;pre‑production&nbsp;builds.</p>
 
-<h3 align="center">Selected work</h3>
-
-<!-- Break inside tags to avoid gaps. The word joiner keeps the two CAF-ai actions together. -->
 <p align="center">
-  <a name="multi-model-architecture" href="https://github.com/zd17z/multi-model-agentic-architecture-overview"><img
-    src="./assets/multi-model.svg" alt="Multi-Model Agentic Architecture repository — independent verification before every merge blocked 4 defective branches"></a><a
-    name="ai-agents" href="https://github.com/zd17z/ai-vengers-overview"><img
-    src="./assets/ai-vengers.svg" alt="ai-vengers repository — how I design AI agent workflows and the tools behind them"></a><br>
-  <a name="full-stack" href="https://github.com/zd17z/cafai"><img
-    src="./assets/caf-ai.svg" alt="CAF-ai repository — fixture-based LLM evaluation, 116 browser checks and 8 accessibility checks"></a><a
-    href="https://cafai-xi.vercel.app"><picture><source
-    media="(max-width: 500px)" srcset="./assets/demo-compact.svg"><img
-    src="./assets/demo.svg" alt="Try the CAF-ai live demo"></picture></a>&#8288;<a
-    href="https://github.com/zd17z/cafai/blob/main/src/engine/match.ts"><picture><source
-    media="(max-width: 500px)" srcset="./assets/ranking-compact.svg"><img
-    src="./assets/ranking.svg" alt="Read the CAF-ai matcher's ranking code"></picture></a><br>
-  <a name="systems" href="https://github.com/zd17z/server-test-tracker"><img
-    src="./assets/tracker.svg" alt="Server Test Tracker repository — all three shifts used it and test pass yield rose by about 25 percentage points"></a><a
+  <a href="https://github.com/zd17z/server-test-tracker"><picture>
+    <source media="(max-width: 1023px)" srcset="./assets/tracker-compact.svg">
+    <img src="./assets/tracker.svg" alt="Server Test Tracker. Servers would fail a test and just sit there. So I built a tracker. All 3 shifts picked it up. Test pass yield rose by about 25 percentage points.">
+  </picture></a><br>
+  <a href="https://github.com/zd17z/multi-model-agentic-architecture-overview"><img
+    src="./assets/multi-model.svg" alt="Multi-Model Agentic Architecture. 44 releases in 9 days with zero rollbacks. 72.5% of bugs caught before release."></a><a
+    href="https://github.com/zd17z/ai-vengers-overview"><img
+    src="./assets/ai-vengers.svg" alt="ai-vengers. How I design workflows for AI agents and decide where each tool fits."></a><br>
+  <a href="https://github.com/zd17z/cafai"><img
+    src="./assets/caf-ai.svg" alt="CAF-ai. I designed it to recommend connectors so you don’t have to dig through a catalog."></a><a
     href="https://github.com/zd17z/portfolio-zd17z"><img
-    src="./assets/rift.svg" alt="Portfolio Rift repository — 67 Rust tests and 64 browser tests at desktop and phone sizes"></a>
+    src="./assets/rift.svg" alt="Portfolio Rift. I lead the build and approve each release. 67 Rust tests and 64 browser tests."></a>
 </p>
 
 <details>
-<summary align="center"><strong>Test system design and QA experience</strong></summary>
+<summary><strong>What I test and how</strong></summary>
 
-**Hardware and software validation** · During new product introduction, I used test automation and regression testing to validate 100+ pre-production builds across hardware, software, and compute. One issue I caught early was a mismatch between the firmware and the standard operating procedure that affected hundreds of units.
+I run automated tests and check for regressions before hardware and software go into production. I caught one issue early that would’ve hit hundreds of units. The firmware didn’t match the standard operating procedure (SOP).
 
-- **Server Test Tracker** · The tracker raised test pass yield by about 25 percentage points and earned company-wide award recognition.
-- **Multi-Model Agentic Architecture** · I designed a gate that requires independent verification before every merge. 18 consecutive changes passed verification with zero reverts.
-- **CAF-ai** · I designed an LLM evaluation framework that uses fixtures to repeat the same test cases. It measures precision@3, capability recall@5, p95 latency, and cost.
+With **Multi-Model Agentic Architecture**, I run up to 10 AI agents at once and keep them isolated. Before every merge, I require an independent check from a different model. I also built in human approval gates.
 
-**Test stack** · Regression testing · Rust tests · Browser automation · Accessibility checks · LLM evaluation fixtures
+I caught 3 bugs before merge, a mix of race conditions and buffer overflows.
+
+I run 227 automated tests, including headless browser tests. Checks went from 4 minutes to 1 minute 15 seconds. I estimate my workflow is 90% more efficient.
+
+I built the LLM tests for **CAF-ai** around fixtures so I can rerun the same cases. I track precision@3, capability recall@5, p95 latency and cost.
+
+CAF-ai also has 116 browser checks and 8 accessibility checks. For **Portfolio Rift**, I run the browser tests at desktop and phone sizes.
 
 </details>

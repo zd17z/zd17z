@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="352" viewBox="0 0 1200 352" role="img" aria-labelledby="title desc">
-  <title id="title">zd17z — SDET · Test Automation &amp; QA</title>
-  <desc id="desc">Play portfolio. A watchtower overlooks a moonlit lake beneath a golden celestial dial.</desc>
+  <title id="title">zd17z · SDET · Test automation &amp; QA</title>
+  <desc id="desc">Play portfolio. The moon dial shows my work in verification, AI agents, LLM evaluation and test tools.</desc>
   <style>
     @media (max-width: 720px) {
       .role { font-size: 37px }
@@ -91,12 +91,16 @@
       <circle r="16" fill="url(#aura)" opacity=".6"/>
       <path d="M0-9 1.6-1.6 7 0 1.6 1.6 0 9-1.6 1.6-7 0-1.6-1.6Z" fill="#ddffff"/>
     </g>
+    <radialGradient id="shade">
+      <stop stop-color="#041728" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#071d30" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#071d30" stop-opacity="0"/>
+    </radialGradient>
     <g id="quadrant" fill="none" stroke="#ffe4a3">
-      <path d="M7-76A76 76 0 0 1 76-7" opacity=".65"/>
-      <path d="M14-84A85 85 0 0 1 84-14" opacity=".6" stroke-width="4" stroke-dasharray="1 6.1"/>
-      <path d="M53-53 64-64" opacity=".82"/>
-      <path d="M0-90 5-76 0-65-5-76Z" fill="#13374d" stroke-width="1.5"/>
-      <path d="M0-83 2.5-76 0-71-2.5-76Z" fill="#8ffaff" stroke="none"/>
+      <path d="M7-86A86 86 0 0 1 39-77M77-39A86 86 0 0 1 86-7" opacity=".8" stroke-width="1.5"/>
+      <path d="M12-94A95 95 0 0 1 43-85M85-43A95 95 0 0 1 94-12" opacity=".75" stroke-width="5" stroke-dasharray="1.5 6.5"/>
+      <path d="M0-100 5-86 0-75-5-86Z" fill="#13374d" stroke-width="1.5"/>
+      <path d="M0-93 2.5-86 0-81-2.5-86Z" fill="#8ffaff" stroke="none"/>
     </g>
     <path id="fir" d="M0-88 3-70 2-71 6-60 4-61 9-49 5-51 11-39 7-40 14-26 8-29 14-18 11-19 17-7 2-11 1 0H-1L-2-10-16-6-10-18-14-16-8-30-13-26-7-42-10-40-5-54-8-51-4-62-6-60-2-72-3-70Z"/>
     <g id="trees">
@@ -120,15 +124,7 @@
 
   <!-- The light above the pass -->
   <rect width="1200" height="352" fill="url(#sky)"/>
-  <circle cx="914" cy="106" r="208" fill="url(#halo)"/>
-  <g transform="translate(914 106)">
-    <use xlink:href="#quadrant"/>
-    <use xlink:href="#quadrant" transform="rotate(90)"/>
-    <use xlink:href="#quadrant" transform="rotate(180)"/>
-    <use xlink:href="#quadrant" transform="rotate(270)"/>
-    <circle r="55" fill="none" stroke="#ffe8b1" opacity=".52"/>
-    <circle r="46" fill="url(#moon)"/>
-  </g>
+  <circle cx="914" cy="114" r="208" fill="url(#halo)"/>
   <g fill="#d3eee9">
     <circle cx="439" cy="66" r="1" opacity=".45"/><circle cx="547" cy="108" r="1.4" opacity=".5"/>
     <circle cx="523" cy="36" r="1.1"/><circle cx="630" cy="82" r=".9"/>
@@ -197,6 +193,43 @@
   </g>
   <rect width="1200" height="352" fill="url(#ink)"/>
 
+  <!-- The four project symbols are part of the moon dial. -->
+  <g transform="translate(914 114)">
+    <circle r="46" fill="url(#moon)"/>
+    <circle r="55" fill="none" stroke="#ffe8b1" opacity=".65"/>
+    <use xlink:href="#quadrant"/>
+    <use xlink:href="#quadrant" transform="rotate(90)"/>
+    <use xlink:href="#quadrant" transform="rotate(180)"/>
+    <use xlink:href="#quadrant" transform="rotate(270)"/>
+    <g id="verification" transform="translate(-63 -63) scale(.6)">
+      <circle r="66" fill="url(#shade)"/>
+      <path d="M0-14V-3L-29 9V17M0-3 29 9V17M0-3V17" fill="none" stroke="#e7bf7e" stroke-width="4.6"/>
+      <path d="M0-32 13-19 0-6-13-19ZM-29 8-19 18-29 28-39 18ZM0 8 10 18 0 28-10 18ZM29 8 39 18 29 28 19 18Z" stroke="url(#gold)" stroke-width="4.8" fill="#072137"/>
+      <path d="M0-26 7-19 0-12-7-19ZM-29 14-25 18-29 22-33 18ZM0 14 4 18 0 22-4 18ZM29 14 33 18 29 22 25 18Z" fill="#79f5ff"/>
+    </g>
+    <g id="agents" transform="translate(63 -63) scale(.6)">
+      <circle r="66" fill="url(#shade)"/>
+      <path d="M0-10V-26M-35 0V14M35 0V14M-24 20-16 29H16L24 20" fill="none" stroke="#d5ac68" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-28-5-20-13H20L28-5V13L19 22H-19L-28 13Z" stroke="url(#gold)" stroke-width="5" fill="#072137"/>
+      <path d="M0-33 7-26 0-19-7-26Z" fill="#9efaff" stroke="#e9c582" stroke-width="3"/>
+      <path d="M-13 1V9M13 1V9" stroke="#79f5ff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g id="llm-evals" transform="translate(63 63) scale(.6)">
+      <circle r="66" fill="url(#shade)"/>
+      <path d="M-35-13 0-30 35-13 0 4Z" fill="#05314a" stroke="url(#gold)" stroke-width="5.3"/>
+      <path d="M-34 1 0 18 34 1M-34 14 0 31 34 14" stroke="url(#gold)" stroke-width="5.3" fill="none"/>
+      <path d="M0-23 21-13 0-3-21-13Z" fill="#58d9e8"/>
+      <path d="M0-23 21-13 0-13-21-13Z" fill="#adffff"/>
+    </g>
+    <g id="test-tools" transform="translate(-63 63) scale(.6)">
+      <circle r="66" fill="url(#shade)"/>
+      <path d="M-12-32V-22M0-32V-22M12-32V-22M-12 22V32M0 22V32M12 22V32M-32-12H-22M-32 0H-22M-32 12H-22M22-12H32M22 0H32M22 12H32" fill="none" stroke="#e7bf7e" stroke-width="4.5"/>
+      <path d="M-22-16-16-22H16L22-16V16L16 22H-16L-22 16Z" fill="#072137" stroke="url(#gold)" stroke-width="5"/>
+      <path d="M0-13 13 0 0 13-13 0Z" fill="#39bdcf" stroke="#79f5ff" stroke-width="3"/>
+      <path d="M0-13 13 0H-13Z" fill="#adffff"/>
+    </g>
+  </g>
+
   <!-- Hairline rails and stepped corners -->
   <rect x="1" y="1" width="1198" height="350" stroke="url(#trim)" stroke-width="2" fill="none"/>
   <path d="M1 62 10 53V29L29 10H59L68 1M1132 1 1141 10H1171L1190 29V53L1199 62M1 290 10 299V323L29 342H59L68 351M1132 351 1141 342H1171L1190 323V299L1199 290" fill="none" stroke="#d3ad6a" stroke-width="1.5"/>
@@ -206,7 +239,7 @@
     <use xlink:href="#mark" y="2.5" fill="#795530"/>
     <use xlink:href="#mark" fill="url(#ivory)" stroke="#ffe9ba" stroke-width=".7"/>
   </g>
-  <text class="role" x="72" y="181" fill="#f5efdf" font-family="Segoe UI, Arial, sans-serif" font-size="33" letter-spacing=".6">SDET · Test Automation &amp; QA</text>
+  <text class="role" x="72" y="181" fill="#f5efdf" font-family="Segoe UI, Arial, sans-serif" font-size="33" letter-spacing=".6">SDET · Test automation &amp; QA</text>
 
   <!-- The README links the entire scene. -->
   <g class="button" transform="translate(68 263)">

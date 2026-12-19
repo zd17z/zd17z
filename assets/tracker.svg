@@ -1,22 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="130" viewBox="0 0 800 130" role="img" aria-labelledby="title desc">
   <title id="title">Server Test Tracker</title>
-  <desc id="desc">All three shifts adopted the tracker. Test pass yield up ~25 percentage points</desc>
+  <desc id="desc">Servers would fail a test and just sit there. So I built a tracker. All 3 shifts picked it up. Test pass yield rose by about 25 percentage points.</desc>
   <defs>
     <linearGradient id="panel" x2="0" y2="1">
       <stop stop-color="#16354a"/><stop offset="1" stop-color="#071729"/>
     </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#13c7d7" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#13c7d7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <path d="M16 5H395V96L384 107H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
-  <g transform="translate(32 29) scale(.32)">
+  <path d="M16 5H795V114L784 125H5V16Z" fill="url(#panel)" stroke="#d9b575" stroke-width="1.5"/>
+  <g transform="translate(61 65)">
+    <circle r="55" fill="url(#glow)"/>
+    <g stroke="#69ced9" fill="none" opacity=".46">
+      <path d="M-9-26V-36L-18-45V-50M0-26V-43M9-26V-34L21-46H33M-9 26V34L-21 46H-33M0 26V43M9 26V36L18 45V50"/>
+      <path d="M-26-9H-34L-45-20V-27M-26 0H-45M-26 9H-36L-46 19M26-9H36L46-19M26 0H45M26 9H34L45 20V27"/>
+      <circle cy="-45" r="2"/><circle cy="45" r="2"/>
+      <circle cx="-47" r="2"/><circle cx="47" r="2"/>
+    </g>
+  </g>
+  <g transform="translate(61 65) scale(.8)">
     <path d="M-12-32V-22M0-32V-22M12-32V-22M-12 22V32M0 22V32M12 22V32M-32-12H-22M-32 0H-22M-32 12H-22M22-12H32M22 0H32M22 12H32" fill="none" stroke="#e7bf7e" stroke-width="4.5"/>
     <path d="M-22-16-16-22H16L22-16V16L16 22H-16L-22 16Z" fill="#072137" stroke="#edc780" stroke-width="5"/>
     <path d="M0-13 13 0 0 13-13 0Z" fill="#39bdcf" stroke="#79f5ff" stroke-width="3"/>
     <path d="M0-13 13 0H-13Z" fill="#adffff"/>
   </g>
-  <g font-family="Segoe UI, Arial, sans-serif" font-weight="bold">
-    <text x="60" y="34" font-size="18" fill="#fff1d6">Server Test Tracker</text>
-    <text x="60" y="61" font-size="16" font-weight="normal" fill="#d5e3f0">All three shifts adopted the tracker.</text>
-    <text x="60" y="86" font-size="16" fill="#83e6e9" textLength="304" lengthAdjust="spacingAndGlyphs">Test pass yield up ~25 percentage points</text>
+  <path d="M490 25V57M490 73V105M490 60L495 65 490 70 485 65Z" fill="none" stroke="#b8965c"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#d5e3f0">
+    <text x="125" y="42" font-size="23" font-weight="bold" fill="#fff1d6">Server Test Tracker</text>
+    <text x="125" y="74" textLength="330" lengthAdjust="spacingAndGlyphs">Servers would fail a test and just sit there.</text>
+    <text x="125" y="100" textLength="336" lengthAdjust="spacingAndGlyphs">So I built a tracker. All 3 shifts picked it up.</text>
+    <g text-anchor="middle">
+      <text x="631" y="55">Test pass yield rose by</text>
+      <text x="631" y="87" font-size="22" font-weight="bold" fill="#83e6e9" textLength="234" lengthAdjust="spacingAndGlyphs">~25 percentage points</text>
+    </g>
   </g>
-  <path d="M364 33l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <path d="M764 38l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
 </svg>
