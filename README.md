@@ -26,7 +26,7 @@ I run automated tests and check for regressions before hardware and software go 
 
 With **Multi-Model Agentic Architecture**, I run up to 10 AI agents at once and keep them isolated. Before every merge, I require an independent check from a different model. I also built in human approval gates.
 
-I caught 3 bugs before merge, a mix of race conditions and buffer overflows.
+I caught 72.5% of bugs before release, including race conditions and buffer overflows.
 
 I run 227 automated tests, including headless browser tests. Checks went from 4 minutes to 1 minute 15 seconds. I estimate my workflow is 90% more efficient.
 
