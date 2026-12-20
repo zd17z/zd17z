@@ -14,9 +14,9 @@
     href="https://github.com/zd17z/ai-vengers-overview"><img
     src="./assets/ai-vengers.svg" alt="ai-vengers. How I design workflows for AI agents and decide where each tool fits."></a><br>
   <a href="https://github.com/zd17z/cafai"><img
-    src="./assets/caf-ai.svg" alt="CAF-ai. I designed it to recommend connectors so you don’t have to dig through a catalog."></a><a
+    src="./assets/caf-ai.svg" alt="CAF-ai. I designed a system that matches your project with the best tools. Describe what you’re building. No need to know them first."></a><a
     href="https://github.com/zd17z/portfolio-zd17z"><img
-    src="./assets/rift.svg" alt="Portfolio Rift. I lead the build and approve each release. 67 Rust tests and 64 browser tests."></a>
+    src="./assets/rift.svg" alt="Portfolio Rift. An interactive 3D portfolio you can play. Custom lightweight renderer, no game engine. Rust · WebAssembly · WebGL2"></a>
 </p>
 
 <details>

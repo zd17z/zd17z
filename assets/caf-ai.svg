@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="116" viewBox="0 0 400 116" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-labelledby="title desc">
   <title id="title">CAF-ai</title>
-  <desc id="desc">I designed it to recommend connectors so you don’t have to dig through a catalog.</desc>
+  <desc id="desc">I designed a system that matches your project with the best tools. Describe what you’re building. No need to know them first.</desc>
   <defs>
     <linearGradient id="panel" x2="0" y2="1">
       <stop stop-color="#16354a"/><stop offset="1" stop-color="#071729"/>
     </linearGradient>
   </defs>
-  <path d="M16 5H395V100L384 111H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
+  <path d="M16 5H395V124L384 135H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
   <g transform="translate(36 33) scale(.29)">
     <path d="M-35-13 0-30 35-13 0 4Z" fill="#05314a" stroke="#edc780" stroke-width="5.3"/>
     <path d="M-34 1 0 18 34 1M-34 14 0 31 34 14" stroke="#edc780" stroke-width="5.3" fill="none"/>
@@ -15,8 +15,9 @@
   </g>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d5e3f0">
     <text x="60" y="39" font-size="20" font-weight="bold" fill="#fff1d6">CAF-ai</text>
-    <text x="25" y="69" textLength="306" lengthAdjust="spacingAndGlyphs">I designed it to <tspan font-weight="bold" fill="#83e6e9">recommend connectors</tspan></text>
-    <text x="25" y="93" textLength="324" lengthAdjust="spacingAndGlyphs">so you don’t have to dig through a catalog.</text>
+    <text x="25" y="69" textLength="356" lengthAdjust="spacingAndGlyphs">I designed a system that <tspan font-weight="bold" fill="#83e6e9">matches your project</tspan></text>
+    <text x="25" y="93" textLength="315" lengthAdjust="spacingAndGlyphs"><tspan font-weight="bold" fill="#83e6e9">with the best tools</tspan>. Describe what you’re</text>
+    <text x="25" y="117" textLength="281" lengthAdjust="spacingAndGlyphs">building. No need to know them first.</text>
   </g>
   <path d="M364 38l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
 </svg>

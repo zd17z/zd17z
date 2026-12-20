@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="116" viewBox="0 0 400 116" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-labelledby="title desc">
   <title id="title">Portfolio Rift</title>
-  <desc id="desc">I lead the build and approve each release. 67 Rust tests · 64 browser tests</desc>
+  <desc id="desc">An interactive 3D portfolio you can play. Custom lightweight renderer, no game engine. Rust · WebAssembly · WebGL2</desc>
   <defs>
     <linearGradient id="panel" x2="0" y2="1">
       <stop stop-color="#16354a"/><stop offset="1" stop-color="#071729"/>
     </linearGradient>
   </defs>
-  <path d="M16 5H395V100L384 111H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
+  <path d="M16 5H395V124L384 135H5V16Z" fill="url(#panel)" stroke="#b8965c" stroke-width="1.5"/>
   <g transform="translate(36 33)">
     <path d="M0-12 10-6V6L0 12-10 6V-6Z" stroke="#ebc279" stroke-width="1.6" fill="#072137"/>
     <path d="M-10-6 0 0 10-6M0 0V12" fill="none" stroke="#ebc279" stroke-width="1.5"/>
@@ -14,8 +14,9 @@
   </g>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#d5e3f0">
     <text x="60" y="39" font-size="20" font-weight="bold" fill="#fff1d6">Portfolio Rift</text>
-    <text x="25" y="69" textLength="314" lengthAdjust="spacingAndGlyphs">I lead the build and approve each release.</text>
-    <text x="25" y="93" font-weight="bold" fill="#83e6e9">67 Rust tests · 64 browser tests</text>
+    <text x="25" y="69" textLength="317" lengthAdjust="spacingAndGlyphs">An <tspan font-weight="bold" fill="#83e6e9">interactive 3D portfolio</tspan> you can play.</text>
+    <text x="25" y="93" textLength="350" lengthAdjust="spacingAndGlyphs">Custom lightweight renderer, no game engine.</text>
+    <text x="25" y="117" textLength="243" lengthAdjust="spacingAndGlyphs"><tspan font-weight="bold" fill="#83e6e9">Rust · WebAssembly · WebGL2</tspan></text>
   </g>
   <path d="M364 38l11-11m-10 0h10v10" stroke="#7fe8eb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
 </svg>
